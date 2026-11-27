@@ -31,16 +31,16 @@
 
 ### YouTube
 * 모든 미리보기, 동영상 재생은 **YouTube IFrame Player API**를 이용해 제공하고 있습니다.
-* 모든 동영상 재생은 **YouTube 약관**에 동의한 것으로 간주됩니다.
-* 조회수 집계는 **YouTube** 정책에 따릅니다.
-* 자세한 내용은 직접 확인 해보시길 바랍니다.
-	* [YouTube 서비스 약관](https://www.youtube.com/t/terms)
-	* [YouTube API 서비스 약관](https://developers.google.com/youtube/terms/api-services-terms-of-service-apac)
-	* [YouTube 개발자 정책 준수](https://developers.google.com/youtube/terms/developer-policies-guide?hl=ko)
+* 모든 동영상 재생
+	* **YouTube 약관**에 동의한 것으로 간주됩니다.
+	* 조회수는 **YouTube** 정책에 따라 집계됩니다.
+* [YouTube 서비스 약관](https://www.youtube.com/t/terms)
+* [YouTube API 서비스 약관](https://developers.google.com/youtube/terms/api-services-terms-of-service-apac)
+* [YouTube 개발자 정책 준수](https://developers.google.com/youtube/terms/developer-policies-guide?hl=ko)
 
 ### 저작권
 * 모든 미리보기, 동영상의 저작권은 **창작자**에게 있습니다.
-* **창작자**는 언제든지 이유없이 **변경, 삭제**를 명령 할 수 있습니다.
+* **창작자**는 언제든지 이유없이 **삭제**를 명령 할 수 있습니다.
 
 ### 출처
 * **글씨체**는 **Noto Sans Korean** 이며 출처는 [여기](https://fonts.google.com/noto/specimen/Noto+Sans+KR)입니다.
@@ -71,3 +71,19 @@
 	* 해결이 가능하다면 수정 될 것입니다.
 	* 해결이 불가능하다면 어떤 위반 사항이 있었고 프로젝트가 중단 되었음을 고지할 것 입니다.
 		* 나머지는 모두 지워집니다.
+
+
+<br><br>
+
+
+
+#
+# 123
+
+
+<br>
+
+
+
+#
+# 123
