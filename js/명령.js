@@ -1,4 +1,10 @@
 
+// SPDX-License-Identifier: MIT
+
+// 참고
+// https://developers.google.com/youtube/iframe_api_reference
+// http://developer.mozilla.org/
+
 const api = document.createElement("script")
 api.src = "https://www.youtube.com/iframe_api"
 
