@@ -22,13 +22,11 @@ function onYouTubeIframeAPIReady()
 		playerVars :
 		{
 			// 다음 자동재생 방지
-			autoplay : 0,
-			// 영상 종료 때 추천 방지
-			rel : 0,
+			// autoplay : 0,
 			// 풀 스크린 버튼 숨김
 			// fs : 0,
 			// 유튜브 자체 키보드 조작 기능 방지 방향키 숫자 0~9 등
-			disablekb : 1,
+			// disablekb : 1,
 			// 유튜브 일부 ui 숨김
 			// controls : 0,
 			// 자막 한글 + pip 모드 제작 대비
