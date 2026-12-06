@@ -2,14 +2,14 @@
 # vtuber voice very loop play 안내
 
 ### 제작 목적
-* 가능한 많은 노래 버튜버들을 **한 눈에!**
+* 가능한 많은 **버튜버**들의 노래를 **한 눈에!**
 * 원하는 노래를 한번에 심지어 **다시보기 속 노래까지!**
 * 듣고있는 노래를 **반복 재생!**
 
 ### 참여
 * 누구나 프로젝트에 참여할 수 있습니다.
 	* [추가 요청](../../issues)
-		* 최소한 노래 2곡 이상 부르신 **버튜버**라면 추가 요청 가능합니다.
+		* 최소한 2곡 이상 부르신 **버튜버**라면 추가 요청 가능합니다.
 		* 노래가 아니어도 반복해서 듣고싶다면 추가 요청 가능합니다.
 		* 작성 양식 준비 중
 	* [제보](../../issues)
@@ -26,9 +26,9 @@
 * 모든 미리보기, 동영상 재생은 **YouTube IFrame Player API**를 이용해 제공하고 있습니다.
 * 모든 동영상 재생은 **YouTube 약관**에 동의한 것으로 간주됩니다.
 * 모든 동영상 재생으로 발생한 조회수는 **YouTube** 정책에 따라 집계됩니다.
-	* [YouTube 서비스 약관](https://www.youtube.com/t/terms)
-	* [YouTube API 서비스 약관](https://developers.google.com/youtube/terms/api-services-terms-of-service-apac)
-	* [YouTube 개발자 정책 준수](https://developers.google.com/youtube/terms/developer-policies-guide?hl=ko)
+* [YouTube 서비스 약관](https://www.youtube.com/t/terms)
+* [YouTube API 서비스 약관](https://developers.google.com/youtube/terms/api-services-terms-of-service-apac)
+* [YouTube 개발자 정책 준수](https://developers.google.com/youtube/terms/developer-policies-guide?hl=ko)
 
 ### 저작권
 * 모든 미리보기, 동영상의 저작권은 **채널 소유자** 또는 **창작자**에게 있습니다.
@@ -36,9 +36,10 @@
 * **채널 소유자** 또는 **창작자**는 언제든지 결정을 번복 할 수 있습니다.
 
 ### 출처
-* 사용한 글씨체는 **Noto Sans Korean**
+* 사용 글씨체 **Noto Sans Korean**
 	* 출처 [https://fonts.google.com/noto/specimen/Noto+Sans+KR](https://fonts.google.com/noto/specimen/Noto+Sans+KR)
-* **YouTube Logo**의 출처는 [https://brand.youtube/youtube-logo](https://brand.youtube/youtube-logo)
+* **YouTube Logo**
+	* 출처 [https://brand.youtube/youtube-logo](https://brand.youtube/youtube-logo)
 
 ### 라이선스
 * 이 프로젝트는 [MIT License](LICENSE)를 사용하고 있습니다.
