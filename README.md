@@ -40,29 +40,18 @@
 <br>
 
 #
-# 준비 중
-
-###
-
-<br>
-
-#
 # 고지
 
 ### YouTube
-* 모든 미리보기, 동영상 재생은 **YouTube IFrame Player API**를 이용해 제공하고 있습니다.
+* 모든 미리보기, 동영상은 **채널 소유자** 또는 **창작자**에게 사용 허가받았습니다.
+	* **채널 소유자** 또는 **창작자**는 언제든지 결정을 바꿀 수 있습니다.
+	* 팬클립, 키리누키 등 비공식 채널은 사용하지 않습니다.
+* 모든 미리보기, 동영상, 동영상 재생은 **YouTube IFrame Player API**를 이용해 제공하고 있습니다.
 * 모든 동영상 재생은 **YouTube 약관**에 동의한 것으로 간주됩니다.
 * 모든 동영상 재생으로 발생한 조회수는 **YouTube** 정책에 따라 집계됩니다.
-* **채널 소유자** 또는 **창작자**의 이익을 위해 자동 재생은 사용하지 않습니다.
 * [YouTube 서비스 약관](https://www.youtube.com/t/terms)
 * [YouTube API 서비스 약관](https://developers.google.com/youtube/terms/api-services-terms-of-service-apac)
 * [YouTube 개발자 정책 준수](https://developers.google.com/youtube/terms/developer-policies-guide?hl=ko)
-
-### 저작권
-* 모든 미리보기, 동영상의 저작권은 **채널 소유자** 또는 **창작자**에게 있습니다.
-* 모든 미리보기, 동영상은 **채널 소유자** 또는 **창작자**에게 허가 받은 것만 사용합니다.
-* **채널 소유자** 또는 **창작자**는 언제든지 결정을 번복 할 수 있습니다.
-* 팬클립, 키리누키 등 비공식 채널의 동영상은 사용하지 않습니다.
 
 ### 출처
 * 사용 글씨체 **Noto Sans Korean**
@@ -75,7 +64,6 @@
 	* 자세한 내용은 [MIT License](LICENSE) 원본을 직접 확인하시길 바랍니다.
 *  [MIT License](LICENSE) 적용 예외 대상.
 	* [YouTube](#YouTube)
-	* [저작권](#저작권)
 	* [출처](#출처)
 	* [명단](/명단)
 
